@@ -25,7 +25,7 @@ This project demonstrates a complete implementation of mutual TLS (mTLS) authent
 
 ### 0. Generate Certificates (First Time Setup)
 
-If the `.pfx` certificate files are missing, generate them using the provided scripts:
+The certificates are not in the repository. Generate your own with the provided scripts (for this demo only, see [certificates/README.md](certificates/README.md)):
 
 **Linux/macOS:**
 ```bash

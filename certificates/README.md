@@ -4,7 +4,9 @@ This directory contains SSL/TLS certificates for mutual TLS (mTLS) demonstration
 
 ## Files
 
-The following certificate files should be generated in this directory:
+> **For this demo only.** Until 23 December 2026 this repository contained a CA certificate with its private key (`CN=MtlsDemo-CA`, valid until September 2035). Anyone can sign certificates with it. If you ever added it to a trust store, remove it, and do not use these certificates or the password `password` outside this demo.
+
+The following certificate files are generated in this directory and stay out of Git:
 
 - **ca.crt, ca.key** - Certificate Authority (CA)
 - **server.crt, server.key, server.pfx** - Server certificate (CN=localhost)
@@ -12,7 +14,7 @@ The following certificate files should be generated in this directory:
 
 ## Generating Certificates
 
-If the `.pfx` files are missing, you can generate them using the provided scripts:
+Generate them once with the provided scripts:
 
 ### On Windows (PowerShell):
 ```powershell
